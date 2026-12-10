@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------
+# Arquivos de trabalho local, fora do versionamento por enquanto
+# ---------------------------------------------------------------
+/ETAPA-0-PROVA-DE-CONCEITO.md
+/tela-1-modelo/
+/tela-2-modelo/
+
+# ---------------------------------------------------------------
+# Diversos
+# ---------------------------------------------------------------
+*.log
+*.swp
+.DS_Store
+.history
+migrate_working_dir/
+
+# ---------------------------------------------------------------
+# Editores / IDEs
+# ---------------------------------------------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------
+# Flutter / Dart / Pub
+# ---------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+# Obs.: pubspec.lock NAO entra aqui. Em aplicativos (ao contrario de
+# bibliotecas) ele deve ser versionado, para travar as versoes.
+
+# ---------------------------------------------------------------
+# Android
+# ---------------------------------------------------------------
+**/android/.gradle
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/android/**/gradle-wrapper.jar
+**/android/**/GeneratedPluginRegistrant.java
+*.jks
+*.keystore
+
+# ---------------------------------------------------------------
+# iOS / macOS
+# ---------------------------------------------------------------
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/.symlinks/
+**/ios/**/DerivedData/
+**/ios/**/Flutter/App.framework
+**/ios/**/Flutter/Flutter.framework
+**/ios/**/Flutter/Generated.xcconfig
+**/ios/**/Flutter/flutter_export_environment.sh
+**/ios/Flutter/Flutter.podspec
+**/ios/Podfile.lock
+**/ios/Pods/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# ---------------------------------------------------------------
+# Segredos / ambiente
+# ---------------------------------------------------------------
+.env
+.env.*
+*.pem
