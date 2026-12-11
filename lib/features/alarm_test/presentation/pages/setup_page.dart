@@ -21,7 +21,7 @@ class SetupPage extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const SizedBox(height: AppSpacing.md),
-              Text('Etapa 0 · Prova de conceito', style: AppText.eyebrowAccent),
+              Text('ETAPA 0 · PROVA DE CONCEITO', style: AppText.eyebrowAccent),
               const SizedBox(height: AppSpacing.xs),
               Text('Teste de alarme', style: AppText.title),
               const SizedBox(height: AppSpacing.xs),
