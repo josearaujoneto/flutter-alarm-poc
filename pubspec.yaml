@@ -12,7 +12,6 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_local_notifications: ^23.0.4
-  flutter_ringtone_player: ^4.0.0+4
   flutter_timezone: ^5.1.1
   material_ui: ^1.1.0
   path_provider: ^2.1.6
