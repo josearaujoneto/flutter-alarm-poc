@@ -1,0 +1,35 @@
+name: alarm_poc
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  android_alarm_manager_plus: ^5.1.2
+  device_info_plus: ^13.3.0
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.0.4
+  flutter_ringtone_player: ^4.0.0+4
+  flutter_timezone: ^5.1.1
+  material_ui: ^1.1.0
+  path_provider: ^2.1.6
+  permission_handler: ^13.1.1
+  timezone: ^0.11.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    # Inter variavel (eixos opsz,wght) - um unico arquivo cobre os pesos
+    # 100..900. Licenca SIL OFL 1.1 em assets/fonts/OFL.txt.
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-var.ttf
